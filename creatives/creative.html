@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Креативи — Магній Гліцинат</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120e08;--gold:#f2c665;--gold-d:#b98313;--orange:#d65a26;--cream:#fff9ef;--ink:#1f1a10;--red:#d5383d;--green:#52bb56}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;font-family:Inter,sans-serif;color:var(--cream)}
+.ad{position:relative;overflow:hidden;background:var(--bg)}
+.u{font-family:Unbounded,sans-serif;line-height:1.08;letter-spacing:-.015em}
+.g{color:var(--gold)}
+.photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.logo{position:absolute;height:84px}
+.pill{display:inline-block;border-radius:999px;font-weight:800}
+.cta{display:inline-flex;align-items:center;gap:14px;border-radius:999px;font-weight:800;color:#fff;background:linear-gradient(135deg,#f06a2b,var(--orange));box-shadow:0 16px 40px rgba(214,90,38,.55)}
+.badge{position:absolute;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-family:Unbounded;font-weight:800;transform:rotate(-10deg);box-shadow:0 14px 40px rgba(0,0,0,.5);border:6px solid #fff9ef}
+.badge small{display:block;font-family:Inter;font-size:.32em;font-weight:700;letter-spacing:.04em}
+
+/* ===== 1: feed 1080x1350, product benefit ===== */
+#a1{width:1080px;height:1350px}
+#a1 .photo{background-image:url(../assets/ai/feed.jpg);inset:220px 0 auto 0;height:860px;background-position:50% 40%}
+#a1 .fade{position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg) 16%,rgba(18,14,8,.55) 24%,rgba(18,14,8,0) 34%,rgba(18,14,8,0) 60%,rgba(18,14,8,.96) 78%,var(--bg) 100%),linear-gradient(90deg,rgba(18,14,8,.5),transparent 18%,transparent 82%,rgba(18,14,8,.5))}
+#a1 .logo{top:44px;left:56px}
+#a1 h1{position:absolute;top:150px;left:56px;font-size:74px;width:620px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+#a1 .badge{width:230px;height:230px;font-size:52px;right:60px;top:60px}
+#a1 .bottom{position:absolute;left:56px;right:56px;bottom:60px}
+#a1 .bens{display:flex;gap:14px;margin-bottom:34px}
+#a1 .bens div{flex:1;background:rgba(255,249,239,.08);border:2px solid rgba(242,198,101,.35);border-radius:24px;padding:20px 16px;text-align:center;font-weight:700;font-size:25px;line-height:1.25}
+#a1 .bens span{display:block;font-size:44px;margin-bottom:6px}
+#a1 .row{display:flex;align-items:center;justify-content:space-between}
+#a1 .price{font-family:Unbounded;font-weight:800;font-size:82px}
+#a1 .price s{font-family:Inter;font-size:36px;color:#b9ab92;font-weight:600;margin-left:12px}
+#a1 .cta{font-size:34px;padding:30px 44px}
+
+/* ===== 2: square 1080x1080, quiz hook ===== */
+#a2{width:1080px;height:1080px;background:radial-gradient(ellipse 70% 60% at 80% 20%,rgba(242,198,101,.16),transparent 70%),radial-gradient(ellipse 60% 60% at 0% 100%,rgba(214,90,38,.2),transparent 70%),var(--bg)}
+#a2 .photo{background-image:url(../assets/ai/quiz.jpg);left:auto;width:520px;height:620px;top:200px;right:-30px;border-radius:40px 0 0 40px;box-shadow:-30px 30px 80px rgba(0,0,0,.6)}
+#a2 .logo{top:44px;left:56px}
+#a2 .kick{position:absolute;top:66px;right:56px;font-size:24px;padding:14px 26px;background:rgba(242,198,101,.14);color:var(--gold);border:2px solid rgba(242,198,101,.4)}
+#a2 h1{position:absolute;top:190px;left:56px;width:560px;font-size:64px}
+#a2 .card{position:absolute;left:56px;top:500px;width:560px;background:linear-gradient(160deg,#2a2014,#1a140c);border:2px solid rgba(242,198,101,.35);border-radius:30px;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+#a2 .steps{display:flex;gap:8px;margin-bottom:20px}
+#a2 .steps i{flex:1;height:10px;border-radius:9px;background:rgba(255,255,255,.1)}
+#a2 .steps i.d{background:var(--gold)}#a2 .steps i.c{background:var(--orange)}
+#a2 .q{font-weight:800;font-size:30px;margin-bottom:18px;line-height:1.25}
+#a2 .opt{border:2px solid rgba(242,198,101,.25);border-radius:18px;padding:16px 20px;font-size:25px;font-weight:600;margin-top:12px;display:flex;gap:14px;align-items:center}
+#a2 .opt.on{border-color:var(--gold);background:rgba(242,198,101,.16)}
+#a2 .hand{position:absolute;left:530px;top:790px;font-size:80px;transform:rotate(-20deg);filter:drop-shadow(0 8px 14px rgba(0,0,0,.6))}
+#a2 .foot{position:absolute;left:56px;right:56px;bottom:52px;display:flex;align-items:center;justify-content:space-between}
+#a2 .cta{font-size:30px;padding:26px 40px}
+#a2 .gift{font-size:26px;font-weight:700;color:var(--gold);text-align:right;line-height:1.3}
+
+/* ===== 3: story 1080x1920, gifts + wheel ===== */
+#a3{width:1080px;height:1920px;background:radial-gradient(ellipse 80% 50% at 50% 55%,rgba(242,198,101,.2),transparent 70%),var(--bg)}
+#a3 .photo{background-image:url(../assets/ai/story.jpg);height:1110px;top:470px;background-position:50% 50%}
+#a3 .fade{position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg) 24%,rgba(18,14,8,0) 33%,rgba(18,14,8,0) 66%,rgba(18,14,8,.95) 80%,var(--bg) 100%)}
+#a3 .logo{top:110px;left:50%;transform:translateX(-50%)}
+#a3 h1{position:absolute;top:220px;left:50px;right:50px;text-align:center;font-size:64px}
+#a3 .sub{position:absolute;top:400px;left:0;right:0;text-align:center;font-size:32px;font-weight:600;color:#e7dcc6}
+#a3 .wheel{position:absolute;width:250px;height:250px;right:36px;top:560px;border-radius:50%;background:conic-gradient(#d65a26 0 60deg,#2a2014 0 120deg,#b98313 0 180deg,#3b2c18 0 240deg,#5f2f1d 0 300deg,#1f1a10 0);box-shadow:0 0 0 10px #2a2014,0 0 0 14px var(--gold-d),0 30px 60px rgba(0,0,0,.6);transform:rotate(18deg)}
+#a3 .wheel:after{content:"Mg";position:absolute;inset:50%;width:84px;height:84px;transform:translate(-50%,-50%) rotate(-18deg);border-radius:50%;background:radial-gradient(circle at 30% 30%,#fbe2a4,var(--gold) 50%,var(--gold-d));display:grid;place-items:center;font-family:Unbounded;font-weight:800;color:var(--ink);font-size:28px}
+#a3 .pin{position:absolute;right:139px;top:534px;border-left:22px solid transparent;border-right:22px solid transparent;border-top:44px solid var(--orange);z-index:2}
+#a3 .gifts{position:absolute;left:40px;top:690px;display:grid;gap:18px}
+#a3 .gifts div{background:rgba(18,14,8,.82);border:2px solid rgba(242,198,101,.45);border-radius:22px;padding:16px 22px;font-size:28px;font-weight:700;display:flex;gap:12px;align-items:center;backdrop-filter:blur(6px)}
+#a3 .bottom{position:absolute;left:60px;right:60px;bottom:250px;text-align:center}
+#a3 .price{font-family:Unbounded;font-weight:800;font-size:100px}
+#a3 .price s{font-family:Inter;font-size:42px;color:#b9ab92;margin-left:14px;font-weight:600}
+#a3 .save{font-size:32px;color:var(--gold);font-weight:700;margin:6px 0 36px}
+#a3 .cta{font-size:40px;padding:34px 60px}
+#a3 .badge{width:200px;height:200px;font-size:48px;left:46px;top:560px}
+#a3 .gifts{display:none}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<div class="ad" id="a1">
+  <div class="photo"></div><div class="fade"></div>
+  <img class="logo" src="../assets/logo.webp" alt="">
+  <h1 class="u">Спокій, який <span class="g">справді засвоюється</span></h1>
+  <div class="badge"><div>−40%<small>ТІЛЬКИ ЗАРАЗ</small></div></div>
+  <div class="bottom">
+    <div class="bens">
+      <div><span>🌙</span>Глибший сон</div>
+      <div><span>🧠</span>Менше стресу</div>
+      <div><span>💪</span>Без затисків</div>
+      <div><span>🌿</span>М’яко для ШКТ</div>
+    </div>
+    <div class="row">
+      <div class="price">798 грн<s>1330</s></div>
+      <div class="cta">Купити + 🎁</div>
+    </div>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="ad" id="a2">
+  <div class="photo"></div>
+  <img class="logo" src="../assets/logo.webp" alt="">
+  <div class="pill kick">🔮 Тест за 60 секунд</div>
+  <h1 class="u">Скільки <span class="g">магнію</span> не вистачає саме вам?</h1>
+  <div class="card">
+    <div class="steps"><i class="d"></i><i class="d"></i><i class="c"></i><i></i><i></i><i></i><i></i></div>
+    <div class="q">Чи бувають судоми або сіпається повіка?</div>
+    <div class="opt">👍 Ні, не помічаю</div>
+    <div class="opt on">🦵 Іноді буває</div>
+    <div class="opt">⚡ Часто, особливо вночі</div>
+  </div>
+  <div class="hand">👆</div>
+  <div class="foot">
+    <div class="cta">Пройти тест →</div>
+    <div class="gift">🎁 Бонус до замовлення<br>за проходження</div>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="ad" id="a3">
+  <div class="photo"></div><div class="fade"></div>
+  <img class="logo" src="../assets/logo.webp" alt="">
+  <h1 class="u">Крути колесо, <span class="g">забирай подарунок</span> 🎁</h1>
+  <div class="sub">до Магнію Гліцинату · подарунки до 1260 грн</div>
+  <div class="pin"></div><div class="wheel"></div>
+  <div class="gifts">
+    <div>🟢 Спіруліна</div>
+    <div>🌼 Пилок</div>
+    <div>✨ Активатор</div>
+    <div>🧩 Підсилювач</div>
+  </div>
+  <div class="badge"><div>−40%<small>АКЦІЯ</small></div></div>
+  <div class="bottom">
+    <div class="price">798 грн<s>1330</s></div>
+    <div class="save">120 капсул · вигода 1081 грн + 5 гайдів</div>
+    <div class="cta">Крутити колесо 🎡</div>
+  </div>
+</div>
+
+<script>
+// ?ad=a1 shows only one creative (for PNG export)
+var p=new URLSearchParams(location.search).get('ad');
+if(p){document.querySelectorAll('.ad').forEach(function(a){if(a.id!==p)a.remove()});document.body.style.background='#120e08'}
+else document.body.style.cssText+='display:grid;gap:40px;justify-items:center;padding:40px';
+</script>
+</body>
+</html>
